@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GeoTracker Pro</string>
+    <string name="no_location_yet">Attente de la position...</string>
+    <string name="location_success_msg">Position mise à jour : Lat=%1$s, Lng=%2$s, Alt=%3$s (Précision: %4$sm)</string>
+    <string name="server_success">Envoyé au serveur avec succès !</string>
+    <string name="server_error">Échec de communication avec le serveur.</string>
+</resources>
