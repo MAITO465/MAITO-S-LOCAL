@@ -1,4 +1,6 @@
-# GeoTracker Pro 🌍
+# MAITO'S LOCAL GeoTracker Pro 🌍
+
+> ### Auteur : AIT OURAJLI MOHAMED
 
 GeoTracker Pro est un mini-projet (inspiré du TP de géolocalisation) permettant de récupérer les coordonnées géographiques d'un smartphone Android et de les envoyer vers un serveur PHP distant pour les stocker dans une base de données MySQL.
 
